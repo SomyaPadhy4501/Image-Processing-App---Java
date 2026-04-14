@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(javac -version)",
+      "Bash(./mvnw clean:*)",
+      "Bash(ls -lh target/*.jar)",
+      "Bash(./mvnw exec:java -q)"
+    ]
+  }
+}
